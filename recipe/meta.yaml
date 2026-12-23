@@ -3,7 +3,7 @@
 
 package:
   name: r-timsac
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 787d2f38ff156282e655c969c50814f55a69461946ab67702f56e85908ad8447
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
